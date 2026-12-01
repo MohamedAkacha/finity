@@ -1,0 +1,11 @@
+# Compatibility pins installed AFTER requirements.txt (separate Docker layer, so changing
+# this file does not re-download PaddleOCR). Keep in sync with tests/unit/test_dependency_pins.py
+#
+# celery 5.4 accepts any kombu < 6, but kombu >= 5.6 needs redis-py >= 6.1 while we use redis 5.2.1
+# -> the worker crashed at start with "Redis transport requires redis-py versions 6.1.0 or later".
+kombu==5.4.2
+
+# AES-GCM encryption of stored documents and of 2FA secrets (small wheel, no compilation)
+cryptography==44.0.0
+# QR code of the 2FA setup (pure Python, no dependency)
+segno==1.6.1

@@ -1,0 +1,13 @@
+{
+  "doc_type": "utility_bill",
+  "fields": {
+    "number": "2026-10-000123",
+    "date": "2026-10-15",
+    "due_date": "2026-11-05",
+    "period_start": "2026-08-01",
+    "period_end": "2026-09-30",
+    "total_ht": "200.000",
+    "total_vat": "38.000",
+    "total_ttc": "238.000"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "doc_type": "invoice",
+  "fields": {
+    "date": "2026-10-12",
+    "seller_tax_id": "4444444D/A/M/000",
+    "buyer_tax_id": "7654321B/A/P/000",
+    "total_ht": "400.000",
+    "total_vat": "76.000",
+    "stamp_duty": "1.000",
+    "total_ttc": "477.000"
+  }
+}

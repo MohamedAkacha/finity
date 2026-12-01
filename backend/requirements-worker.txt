@@ -1,0 +1,4 @@
+-r requirements.txt
+PyMuPDF==1.25.1
+paddlepaddle==2.6.2
+paddleocr==2.8.1

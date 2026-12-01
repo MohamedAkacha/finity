@@ -1,0 +1,15 @@
+{
+  "doc_type": "invoice",
+  "fields": {
+    "number": "F-2026-0142",
+    "date": "2026-11-12",
+    "seller_name": "SOCIETE EXEMPLE FOURNITURES SARL",
+    "seller_tax_id": "7654321B/A/M/000",
+    "buyer_name": "CLIENT TEST SA",
+    "buyer_tax_id": "1234567A/M/000",
+    "total_ht": "1000.000",
+    "total_vat": "190.000",
+    "stamp_duty": "1.000",
+    "total_ttc": "1191.000"
+  }
+}

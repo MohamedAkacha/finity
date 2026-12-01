@@ -1,0 +1,9 @@
+{
+  "doc_type": "receipt",
+  "fields": {
+    "merchant_name": "LIBRAIRIE EL AMAL",
+    "number": "004512",
+    "date": "2026-10-20",
+    "total_ttc": "35.000"
+  }
+}

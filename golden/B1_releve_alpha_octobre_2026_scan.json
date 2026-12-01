@@ -1,0 +1,7 @@
+{
+  "doc_type": "bank_statement",
+  "fields": {
+    "opening_balance": "10000.000",
+    "closing_balance": "12722.000"
+  }
+}

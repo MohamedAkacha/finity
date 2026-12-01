@@ -1,0 +1,14 @@
+{
+  "doc_type": "invoice",
+  "fields": {
+    "number": "AL-2026-0101",
+    "date": "2026-10-12",
+    "seller_tax_id": "1234567A/A/M/000",
+    "buyer_name": "Gamma SA",
+    "buyer_tax_id": "2222222B/A/M/000",
+    "total_ht": "3000.000",
+    "total_vat": "570.000",
+    "stamp_duty": "1.000",
+    "total_ttc": "3571.000"
+  }
+}
